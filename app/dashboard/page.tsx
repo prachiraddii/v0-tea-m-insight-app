@@ -96,12 +96,20 @@ export default function DashboardPage() {
             <h1 className="text-4xl font-bold text-foreground mb-2">Dashboard</h1>
             <p className="text-muted-foreground">Manage and track animal incident reports</p>
           </div>
-          <Button
-            onClick={() => router.push('/report')}
-            className="bg-primary hover:bg-primary/90 text-white font-semibold"
-          >
-            + New Report
-          </Button>
+          <div className="flex gap-3 flex-wrap">
+            <Button
+              onClick={() => router.push('/qr-scanner')}
+              className="bg-accent hover:bg-accent/90 text-white font-semibold"
+            >
+              📱 Scan Animal
+            </Button>
+            <Button
+              onClick={() => router.push('/report')}
+              className="bg-primary hover:bg-primary/90 text-white font-semibold"
+            >
+              + New Report
+            </Button>
+          </div>
         </div>
 
         {/* Stats Cards */}

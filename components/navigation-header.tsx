@@ -28,6 +28,26 @@ export function NavigationHeader({ userName, userRole }: { userName: string; use
             </span>
           </div>
 
+          {/* Navigation Links */}
+          <div className="hidden md:flex items-center gap-2">
+            <Button
+              onClick={() => router.push('/dashboard')}
+              variant="ghost"
+              size="sm"
+              className="text-foreground hover:bg-primary/10"
+            >
+              Dashboard
+            </Button>
+            <Button
+              onClick={() => router.push('/qr-scanner')}
+              variant="ghost"
+              size="sm"
+              className="text-foreground hover:bg-accent/10"
+            >
+              Scan Animal
+            </Button>
+          </div>
+
           {/* User info and logout */}
           <div className="flex items-center gap-4">
             <div className="hidden sm:block text-right">
