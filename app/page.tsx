@@ -17,6 +17,12 @@ export default function HomePage() {
     setLoading(false);
   }, []);
 
+  useEffect(() => {
+    if (!loading && user) {
+      router.push('/dashboard');
+    }
+  }, [user, loading, router]);
+
   if (loading) {
     return (
       <div className="min-h-screen bg-gradient-to-br from-background to-primary/5 flex items-center justify-center">
@@ -155,13 +161,6 @@ export default function HomePage() {
       </div>
     );
   }
-
-  // If user is logged in, redirect to dashboard
-  useEffect(() => {
-    if (user) {
-      router.push('/dashboard');
-    }
-  }, [user, router]);
 
   return null;
 }
