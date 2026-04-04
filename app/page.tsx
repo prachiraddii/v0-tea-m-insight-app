@@ -115,6 +115,11 @@ export default function HomePage() {
                   icon: '📍',
                 },
                 {
+                  title: 'QR Code Scanner',
+                  description: 'Scan animal QR codes to access complete health records and vaccination status',
+                  icon: '📱',
+                },
+                {
                   title: 'Role-Based Access',
                   description: 'Customized dashboards for different user roles and responsibilities',
                   icon: '👥',
